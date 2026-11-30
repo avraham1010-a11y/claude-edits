@@ -1,3 +1,14 @@
+# עדכון 30.11.2026 — הדף עבר ל-Vercel והטופס כבר לא שולח ל-Make
+
+- **כתובת חיה:** https://in-tech2-site.vercel.app (פריסה: `vercel deploy --prod` מתוך התיקייה; `vercel.json` עם `cleanUrls` כדי ש-`/thank-you` יעבוד).
+- **הטופס שולח ל-** `https://webinarhasifamail0.vercel.app/api/intech-lead` (השרת של טק-קריירה, ריפו webinar-mailer-tech-career). הליד נכנס ללוח המועמדים הראשי, קבוצה "מתעניינים באינטק", ומקבל מייל 0 מ-intech@. **ה-webhook של Make כבר לא בשימוש בדף הזה.**
+- **צ'קבוקסים:** `exp-consent` (חובה, חוסם שליחה) ו-`exp-marketing` (רשות). שניהם נשלחים כ-`consentUpdates` / `consentMarketing` / `consentAt`.
+- **וואטסאפ:** 972546977407 (מאיה), במקום מספר הדמה.
+- **התוכן גנרי:** הוסרו כל התאריכים ותיאורי "הסדרה הקרובה", וכפתור "הוספה ליומן" בעמוד התודה מוסתר.
+- **הכתובת הישנה (in-tech2.netlify.app)** עדיין מציגה את הגרסה הישנה ושולחת ל-Make. כדאי להפנות אותה לכתובת החדשה.
+
+---
+
 # in-tech2 – דף הנחיתה של InTech (הגרסה החיה)
 
 זה ה-build המדויק שעלה ל-https://in-tech2.netlify.app/ (Next.js static export).
